@@ -1,0 +1,6 @@
+hero_id,hero_name,universe_id,latitude,longitude,capabilities,max_speed_kmh,availability,deployment_range_km,active_assignment_id,operational_restrictions
+SHI-H1,Levi Ackerman (Humanity's Strongest),SHIGANSHINA,40.681671,-73.999064,ODM_MANEUVER|TITAN_SLAYING|URBAN_RESCUE,160,AVAILABLE,6.0,,Worth an entire brigade
+SHI-H2,Mikasa Ackerman (Ace Soldier),SHIGANSHINA,40.688471,-73.97805,ODM_MANEUVER|TITAN_SLAYING|CROWD_CONTROL,140,AVAILABLE,6.0,,Burns gas fast; resupply after 2 missions
+SHI-H3,Eren Yeager (Attack Titan),SHIGANSHINA,40.680097,-73.973836,TITAN_SHIFTER|HEAVY_RESCUE|TITAN_SLAYING,80,AVAILABLE,6.0,,"Attack Titan: carries a boulder to seal a breach, may cross districts; risk of a feral transformation"
+SHI-H4,Armin Arlert (Strategist),SHIGANSHINA,40.671921,-73.984188,CROWD_CONTROL|URBAN_RESCUE|RESUPPLY,60,AVAILABLE,6.0,,Plans the evacuation routes
+SHI-H5,Hange Zoe (Squad Leader),SHIGANSHINA,40.659084,-73.990608,HEAVY_RESCUE|RESUPPLY|ODM_MANEUVER,100,AVAILABLE,6.0,,Thunder spears and titan research

@@ -1,0 +1,77 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>Attack on Titan // Humanity's Last Stand</title>
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link href="https://fonts.googleapis.com/css2?family=Cinzel:wght@600;700;900&family=IM+Fell+English+SC&family=Rajdhani:wght@500;600;700&display=swap" rel="stylesheet">
+<link rel="stylesheet" href="vendor/leaflet/leaflet.css">
+<link rel="stylesheet" href="style.css">
+<script type="importmap">{ "imports": { "three": "./vendor/three/three.module.js", "three/addons/": "./vendor/three/addons/" } }</script>
+</head>
+<body class="mission">
+<div id="world"></div>
+<div id="halftone"></div>
+<div id="vignette"></div>
+
+<header id="hud">
+  <div class="logo"><span class="tagged">⚔ PARADIS DEFENCE</span><b>HUMANITY'S LAST STAND</b></div>
+  <div id="modes">
+    <button data-mode="villain" class="mode-btn villain-btn">👹 TITAN MODE<small>be the titans &amp; spies</small></button>
+    <button data-mode="mission" class="mode-btn mission-btn on">🛡️ MISSION MODE<small>hold the Walls</small></button>
+    <button data-mode="zero" class="mode-btn zero-btn">⚡ ZERO HOUR<small>sanctuary collapse</small></button>
+  </div>
+  <div id="verses"></div>
+  <div id="clock"><span id="sky">☀️</span><div><b id="simtime">Day 1 06:00</b><small>tick <span id="tick">0</span> · 5 sim-min per tick</small></div></div>
+  <div id="simctl">
+    <button id="btn-pause" class="btn">❚❚</button>
+    <button id="btn-step" class="btn" title="one tick">+1</button>
+    <button id="btn-skip" class="btn" title="skip one hour (day to night)">⏩ 1h</button>
+    <label class="tog" title="random titan attacks"><input type="checkbox" id="tog-auto">auto-attacks</label>
+    <label class="tog" title="Erwin approves every plan automatically"><input type="checkbox" id="tog-approve">Erwin autopilot</label>
+    <a class="tog" href="/game/" style="text-decoration:none;color:inherit" title="pixel-art story game: play as a soldier or a titan">🎮 story game</a>
+    <label class="tog" title="retro pixel look: same 3D scene, low resolution"><input type="checkbox" id="tog-pixel">pixel</label>
+    <select id="pixel-size" title="pixel size"><option value="0.75">sharp</option><option value="0.5">retro</option><option value="0.3">chunky</option></select>
+    <button id="btn-play" class="btn hot" title="play as a soldier with ODM gear">⚔ Play soldier</button>
+    <button id="btn-full" class="btn ghost" title="hide the side panels (key: H)">⛶ Full view</button>
+    <button id="btn-scenario" class="btn hot">▶ Story mode</button>
+    <button id="btn-reset" class="btn ghost">Reset</button>
+    <select id="role" title="Military clearance">
+      <option value="erwin-commander-token">Erwin Smith (Commander)</option>
+      <option value="pixis-field-token">Dot Pixis (evacuation)</option>
+      <option value="cadet-analyst-token">Cadet clerk (read-only)</option>
+    </select>
+  </div>
+</header>
+
+<div id="verse-title"></div>
+<div id="armed" class="hidden"></div>
+
+<div id="mm-wrap"><div id="minimap"></div><div class="mm-ring"></div><div id="mm-label">TROST DISTRICT</div><div class="mm-n">N</div></div>
+
+<section id="inspector" class="hidden"></section>
+<section id="herocam" class="hidden"></section>
+
+<aside id="panel">
+  <nav id="tabs"></nav>
+  <div id="tabbody"></div>
+</aside>
+
+<footer id="feed"></footer>
+<div id="jump" class="hidden"><div class="slices"></div><div class="jt"></div></div>
+<div id="toast"></div>
+<section id="odm-pick" class="hidden"></section>
+<section id="odm-hud" class="hidden">
+  <div class="cross"></div>
+  <div class="odm-stats"><div id="odm-face"></div><div id="odm-who"></div><div id="odm-hearts"></div>
+    <div class="bar"><i id="odm-gas"></i><span>GAS</span></div><div class="bar blade"><i id="odm-edge"></i><span id="odm-blades">BLADES</span></div>
+    <div id="odm-kills"></div></div>
+  <div id="odm-map"><canvas width="220" height="220"></canvas><div class="mm-info"><div id="odm-mm-mate"></div><div id="odm-mm-shel"></div><div id="odm-mm-sup"></div></div></div>
+  <div id="odm-msg"></div><div id="odm-nape"></div>
+  <div class="odm-help">MOUSE: click to aim with mouse · hold LEFT: anchor · RIGHT: slash<br>KEYBOARD: ← → ↑ ↓ aim · hold E (or Q): anchor · SPACE: reel in / jump · SHIFT: gas · WASD: move · F: slash nape · R: new blades · ESC: exit</div>
+</section>
+<script src="vendor/leaflet/leaflet.js"></script>
+<script type="module" src="js/main.js"></script>
+</body>
+</html>

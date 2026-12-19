@@ -1,0 +1,5 @@
+hero_id,hero_name,universe_id,latitude,longitude,capabilities,max_speed_kmh,availability,deployment_range_km,active_assignment_id,operational_restrictions
+KAR-H1,Hannes (Garrison Captain),KARANES,40.683632,-73.994395,CROWD_CONTROL|URBAN_RESCUE|TITAN_SLAYING,60,AVAILABLE,6.0,,Knows every street of the wall towns
+KAR-H2,Rico Brzenska (Elite Squad),KARANES,40.680339,-73.979706,ODM_MANEUVER|TITAN_SLAYING|RESUPPLY,120,AVAILABLE,6.0,,Fires the smoke signals
+KAR-H3,Ian Dietrich (Elite Squad),KARANES,40.673134,-73.965317,ODM_MANEUVER|TITAN_SLAYING|URBAN_RESCUE,110,AVAILABLE,6.0,,
+KAR-H4,Mitabi Jarnach (Elite Squad),KARANES,40.673298,-73.980165,HEAVY_RESCUE|TITAN_SLAYING,80,AVAILABLE,6.0,,Wall-top cannon crews follow his lead

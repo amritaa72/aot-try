@@ -1,0 +1,5 @@
+hero_id,hero_name,universe_id,latitude,longitude,capabilities,max_speed_kmh,availability,deployment_range_km,active_assignment_id,operational_restrictions
+STO-H1,Nile Dok (MP Commander),STOHESS,40.684995,-73.990603,CROWD_CONTROL|URBAN_RESCUE|TITAN_SLAYING,60,AVAILABLE,6.0,,Commands the inner-wall police
+STO-H2,Marlo Freudenberg (MP),STOHESS,40.684821,-73.981931,CROWD_CONTROL|URBAN_RESCUE,60,AVAILABLE,6.0,,Honest recruit who wants to fix the Brigade
+STO-H3,Hitch Dreyse (MP),STOHESS,40.683133,-73.971351,ODM_MANEUVER|URBAN_RESCUE,100,AVAILABLE,6.0,,
+STO-H4,Boris Feulner (MP),STOHESS,40.673854,-73.993089,HEAVY_RESCUE|CROWD_CONTROL,50,AVAILABLE,6.0,,

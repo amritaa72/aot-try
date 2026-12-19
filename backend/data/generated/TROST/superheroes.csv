@@ -1,0 +1,6 @@
+hero_id,hero_name,universe_id,latitude,longitude,capabilities,max_speed_kmh,availability,deployment_range_km,active_assignment_id,operational_restrictions
+TRO-H1,Jean Kirstein (Squad Leader),TROST,40.67546,-74.003393,URBAN_RESCUE|CROWD_CONTROL|TITAN_SLAYING,70,AVAILABLE,6.0,,Keeps panicking cadets and civilians moving
+TRO-H2,Sasha Blouse (Sharpshooter),TROST,40.681637,-73.98184,ODM_MANEUVER|RESUPPLY|TITAN_SLAYING,120,AVAILABLE,6.0,,Will raid any storehouse for rations
+TRO-H3,Connie Springer (Scout),TROST,40.678285,-73.966791,ODM_MANEUVER|HEAVY_RESCUE|TITAN_SLAYING,110,AVAILABLE,6.0,,
+TRO-H4,Historia Reiss (Cadet),TROST,40.675095,-73.97994,URBAN_RESCUE|CROWD_CONTROL,60,AVAILABLE,6.0,,Rides ahead to warn villages
+TRO-H5,Ymir (Jaw Titan),TROST,40.659183,-74.001932,TITAN_SHIFTER|TITAN_SLAYING,90,AVAILABLE,6.0,,Hides her titan power; may cross districts
