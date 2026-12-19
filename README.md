@@ -1,5 +1,6 @@
 # Attack on Titan // Humanity's Last Stand
 
+Genuinly speaking it was just a cheap copy of 2 ideas, of my earlier hackathon project and AOT, nevertheless just gave a try.
 An Attack on Titan version of the **Operation Doomsday "Last Sanctuary"** prototype (Problem Statement 02, RVCE Accelerate).
 The titans have breached the Walls. Four troops defend four walled districts of Paradis. They find the safe zones,
 evacuate civilians, and share limited food, water, medicine and ODM gas **efficiently and fairly**, both inside each
